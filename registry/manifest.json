@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_folder_id": "1KRuMs74h_cDfVcKiXL33GcaIVuNabNd-",
-  "generated_at": "2026-11-28T04:01:56Z",
+  "generated_at": "2026-11-30T04:01:57Z",
   "upstream_skill_count": 95,
   "repository_skill_count": 100,
   "legacy_skill_count": 14,
@@ -332,8 +332,8 @@
       "path": "skills/bpm4-datalens-dashboard/SKILL.md",
       "drive_id": "1o5jM5V0XRpKqi75mPO-e-TjuyfylB7Sk",
       "mime_type": "text/markdown",
-      "modified_time": "2026-08-11T19:48:43.784Z",
-      "drive_md5": "4d68db367289ca9d1c6ece4ea7e13660"
+      "modified_time": "2026-11-28T19:00:14.666Z",
+      "drive_md5": "75e5d37a5f0ff0e4e37606a12f366494"
     },
     {
       "path": "skills/bpm4-healthcare-clinic-economics/SKILL.md",
@@ -2026,7 +2026,7 @@
       "path": "skills/ingest-2/SKILL.md",
       "drive_id": "1AtI275d8IFLwJzmm0WQRVACiIKjHoiAG",
       "mime_type": "text/markdown",
-      "modified_time": "2026-11-28T03:51:52.453Z",
+      "modified_time": "2026-11-28T07:23:49.755Z",
       "drive_md5": "f7b388ebc0dfd9e9d811c4f37370cad7"
     },
     {
@@ -2698,8 +2698,8 @@
       "path": "skills/rail/SKILL.md",
       "drive_id": "1IzAPHwTHD7sZjpRIWZgJzMBMYew7GD-C",
       "mime_type": "text/markdown",
-      "modified_time": "2026-11-22T18:21:46.264Z",
-      "drive_md5": "546275531d90c030de06960704b20e62"
+      "modified_time": "2026-11-28T19:00:14.664Z",
+      "drive_md5": "3cc1960443c8d294e02f1d219b6fda82"
     },
     {
       "path": "skills/research-agent/SKILL.md",
@@ -3413,8 +3413,8 @@
       "files": [
         {
           "path": "skills/bpm4-datalens-dashboard/SKILL.md",
-          "sha256": "2da479ac4a0d76e8b2fdddd30a9f1ac082711cd8e6861fc1cd573a95df40b719",
-          "size": 17167
+          "sha256": "35afeae3bb95227f73d510f12aa9f5127daee6396f63f865bf4f1a577df0b294",
+          "size": 17993
         }
       ]
     },
@@ -5616,8 +5616,8 @@
       "files": [
         {
           "path": "skills/rail/SKILL.md",
-          "sha256": "ff1caef990e44681d211be44247177b4e3b00aa80afba9a0159d42dfba852f39",
-          "size": 294615
+          "sha256": "30a6bf05d6003aa3d6cbdf78150b1cfe26c11bd8357d5452e5858f9c1b2cc5bc",
+          "size": 295781
         }
       ]
     },

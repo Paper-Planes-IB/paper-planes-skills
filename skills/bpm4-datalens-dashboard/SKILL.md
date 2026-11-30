@@ -112,6 +112,8 @@ Follow this order:
 
 ## Data Model Rules
 
+В дашбордах БПМ‑4 проверяй все четыре блока ДМ4.1: сегмент/отрасль, регион, продукт, канал и модель продаж. Для подтверждённых применимых срезов сохраняй общие определения и ключи, показывай значения как фильтры и разрезы, проверяй совместный пересчёт формулы прибыли и виджетов, итоги, остаток и отсутствие двойного счёта. Для неподтверждённых полей укажи источник пробела и следующую проверку. [Стандарт ДМ4.1](https://drive.google.com/file/d/1KSRg88vFyTgrzh4GBtI_lyrv_dFSSMJR/view).
+
 DataLens BPM-4 dashboards should stand on calculated SQL views or a clean dataset layer, not on heavy chart-level formulas.
 
 Minimum field groups for commercial dashboards:
