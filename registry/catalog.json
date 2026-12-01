@@ -398,6 +398,16 @@
     "slices": "Внутренние процессы · Контент и редактура"
   },
   {
+    "skill": "diff-skill",
+    "type": "Внутренние процессы",
+    "description": "Скилл помогает выполнить задачу «diff skill» по заданному рабочему процессу. Он задаёт порядок действий, требования к результату и проверку качества.",
+    "source": "Илья / GitHub",
+    "github": "https://github.com/Paper-Planes-IB/paper-planes-skills/tree/main/skills/diff-skill",
+    "page": "https://lms.paper-planes.ru/knowledge/skill-diff-skill",
+    "slices": "Без среза",
+    "lifecycle": "active"
+  },
+  {
     "skill": "evening-check",
     "slug": "evening-check",
     "type": "Внутренние процессы",
@@ -1285,6 +1295,16 @@
     "lifecycle": "active"
   },
   {
+    "skill": "dm41-rvid",
+    "type": "Общее / без среза",
+    "description": "Скилл помогает выполнить задачу «dm41 rvid» по заданному рабочему процессу. Он задаёт порядок действий, требования к результату и проверку качества.",
+    "source": "Илья / GitHub",
+    "github": "https://github.com/Paper-Planes-IB/paper-planes-skills/tree/main/skills/dm41-rvid",
+    "page": "https://lms.paper-planes.ru/knowledge/skill-dm41-rvid",
+    "slices": "Без среза",
+    "lifecycle": "active"
+  },
+  {
     "skill": "hypothesis-map-builder",
     "type": "Общее / без среза",
     "description": "Собирает карту гипотез и связей между ними. Группирует предположения, доказательства, риски и критерии проверки.",
@@ -1492,6 +1512,16 @@
     "github": "https://github.com/Paper-Planes-IB/paper-planes-skills/tree/main/skills/admin",
     "page": "https://lms.paper-planes.ru/knowledge/3-я-консультант-реестр-скиллов-и-промптов-codex-admin-3918f46b",
     "slices": "Управление проектами · Внутренние процессы · Контент и редактура",
+    "lifecycle": "active"
+  },
+  {
+    "skill": "alpamys-sales-rail",
+    "type": "Управление проектами",
+    "description": "Скилл помогает выполнить задачу «alpamys sales rail» по заданному рабочему процессу. Он задаёт порядок действий, требования к результату и проверку качества.",
+    "source": "Илья / GitHub",
+    "github": "https://github.com/Paper-Planes-IB/paper-planes-skills/tree/main/skills/alpamys-sales-rail",
+    "page": "https://lms.paper-planes.ru/knowledge/skill-alpamys-sales-rail",
+    "slices": "Без среза",
     "lifecycle": "active"
   },
   {

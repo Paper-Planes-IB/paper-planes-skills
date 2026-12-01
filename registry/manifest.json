@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source_folder_id": "1KRuMs74h_cDfVcKiXL33GcaIVuNabNd-",
-  "generated_at": "2026-11-30T04:01:57Z",
-  "upstream_skill_count": 95,
-  "repository_skill_count": 100,
+  "generated_at": "2026-12-01T04:02:24Z",
+  "upstream_skill_count": 98,
+  "repository_skill_count": 103,
   "legacy_skill_count": 14,
   "upstream_inventory": [
     {
@@ -159,6 +159,20 @@
       "mime_type": "application/octet-stream",
       "modified_time": "2026-05-19T20:59:14.717Z",
       "drive_md5": "2da10eea8437b832d3598dec6f6320f3"
+    },
+    {
+      "path": "skills/alpamys-sales-rail/SKILL.md",
+      "drive_id": "1HTcBFDS22lp_MaQQaKKNC-yRiDaST9sU",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-28T09:14:53.121Z",
+      "drive_md5": "8dc0aa4c83fd8a7789b36d8568cf2c73"
+    },
+    {
+      "path": "skills/alpamys-sales-rail/references/example.md",
+      "drive_id": "1RQ9I5EId7IDKxH4WfEaNU2TZEHVJjLBa",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-28T09:01:24.592Z",
+      "drive_md5": "810b462441b6fcb38088f0b14998d06c"
     },
     {
       "path": "skills/autoresearch/SKILL.md",
@@ -876,10 +890,10 @@
     },
     {
       "path": "skills/deepresearch/SKILL.md",
-      "drive_id": "1D2mCCRy_N1AQPyzKf8ha9EtpBc-QQ7nR",
+      "drive_id": "1xioOpODJEmJZbb83YS4BuYIXWA0H33-T",
       "mime_type": "text/markdown",
-      "modified_time": "2026-11-22T21:47:02.156Z",
-      "drive_md5": "59d47cda55d0a5575e87aea603728b02"
+      "modified_time": "2026-11-28T17:20:56.317Z",
+      "drive_md5": "ac375449d5424c914ad931b31861bf71"
     },
     {
       "path": "skills/demand-supply-match-intelligence/SKILL.md",
@@ -887,6 +901,111 @@
       "mime_type": "text/markdown",
       "modified_time": "2026-05-19T20:30:32.322Z",
       "drive_md5": "45d484ce70942f26819eeda4bdc470aa"
+    },
+    {
+      "path": "skills/diff-skill/SKILL.md",
+      "drive_id": "1KEfeTx79hR-V1_djNkC6DHOLXXtLdulL",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.964Z",
+      "drive_md5": "62baa617f355ad659187c7151dd7d601"
+    },
+    {
+      "path": "skills/diff-skill/diff-process.md",
+      "drive_id": "1WBKvjahLn6nInBawfqmtvzvVUfE-FiKM",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.964Z",
+      "drive_md5": "ece8c547b486304e1d9500efdf8fd3bf"
+    },
+    {
+      "path": "skills/diff-skill/evals/clean-refactor/eval.json",
+      "drive_id": "1u5XnnEpUc0TjxJ9faCN75gBuOUYWMmbg",
+      "mime_type": "application/json",
+      "modified_time": "2026-11-29T21:55:15.964Z",
+      "drive_md5": "0b8081b06f27f9e0738fd144b698e2e5"
+    },
+    {
+      "path": "skills/diff-skill/evals/clean-refactor/test-files/after/SKILL.md",
+      "drive_id": "1INarpz0VX9dowAvgbgNfZK5FH0hOWH6w",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.964Z",
+      "drive_md5": "460cecbcf3de89f34ae260c9a6cef770"
+    },
+    {
+      "path": "skills/diff-skill/evals/clean-refactor/test-files/after/review-process.md",
+      "drive_id": "1weP0e1Qz2BaWPwaqAPwztD23q8bcCZOw",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.964Z",
+      "drive_md5": "15eea94626a911068b34dfb587661bbd"
+    },
+    {
+      "path": "skills/diff-skill/evals/clean-refactor/test-files/before/SKILL.md",
+      "drive_id": "1r8J26p_4W3ulgxiZsoEUUzG3tejt81pE",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.964Z",
+      "drive_md5": "e14d485637514ca9a4b29cb3135f9613"
+    },
+    {
+      "path": "skills/diff-skill/evals/known-degradation/eval.json",
+      "drive_id": "1q2isL_PylCkwlADsRcnc0sPuP5HCe0RI",
+      "mime_type": "application/json",
+      "modified_time": "2026-11-29T21:55:15.964Z",
+      "drive_md5": "c066a91731c807b7176c4dc0b6abf15c"
+    },
+    {
+      "path": "skills/diff-skill/evals/known-degradation/test-files/after/SKILL.md",
+      "drive_id": "1VGv-TBSYciRkWeA5IJnz1QtlistvXE8x",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.965Z",
+      "drive_md5": "8471821187ba8aae910034ac3a1878b5"
+    },
+    {
+      "path": "skills/diff-skill/evals/known-degradation/test-files/after/example-process.md",
+      "drive_id": "1pov_X2wuP2iY2kI-CbTb1u7pBmpguL2M",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.965Z",
+      "drive_md5": "3b7b9510dc43306b82b5f6a402f04ca8"
+    },
+    {
+      "path": "skills/diff-skill/evals/known-degradation/test-files/after/shared-conventions.md",
+      "drive_id": "1U6i4J7_HHO-DfLpPX49GGOCCilZut9Zj",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.965Z",
+      "drive_md5": "34bc8090d7e8a1345f12af3450654c19"
+    },
+    {
+      "path": "skills/diff-skill/evals/known-degradation/test-files/before/SKILL.md",
+      "drive_id": "1dT73OIr7O1z259axtpwq4SLZnh4olUqu",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.965Z",
+      "drive_md5": "c2c38c393a03c99e27027fb0dbc219a4"
+    },
+    {
+      "path": "skills/diff-skill/evals/known-degradation/test-files/before/example-process.md",
+      "drive_id": "1GwvvxOSK9-LWhHjQrqDCu8W37RvZ6DGl",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.965Z",
+      "drive_md5": "febfa75abefa3eb5a56dbaf10df3b8ef"
+    },
+    {
+      "path": "skills/diff-skill/evals/known-degradation/test-files/before/shared-conventions.md",
+      "drive_id": "1k--3BF_UNQyHYm9GzWPE50fnTg-Z1i-H",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.965Z",
+      "drive_md5": "52a1155a31ca4e2f00f1210ecb85a8d3"
+    },
+    {
+      "path": "skills/diff-skill/shared-capy-knowledge-protocol.md",
+      "drive_id": "14zkZFiqAxNq6CCWs33b7LvfAs8OJuX1c",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-29T21:55:15.965Z",
+      "drive_md5": "b4eab0ae5b1cbfbe56aab785eb8bcf89"
+    },
+    {
+      "path": "skills/dm41-rvid/SKILL.md",
+      "drive_id": "1iIQemF7nM6xBHJreYT8lbb0EIQGrJ7gm",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-11-28T20:32:41.527Z",
+      "drive_md5": "ffd966da4d7496188d8227d573ff8c67"
     },
     {
       "path": "skills/expert-article-writer/SKILL.md",
@@ -2026,8 +2145,8 @@
       "path": "skills/ingest-2/SKILL.md",
       "drive_id": "1AtI275d8IFLwJzmm0WQRVACiIKjHoiAG",
       "mime_type": "text/markdown",
-      "modified_time": "2026-11-28T07:23:49.755Z",
-      "drive_md5": "f7b388ebc0dfd9e9d811c4f37370cad7"
+      "modified_time": "2026-11-29T11:42:40.356Z",
+      "drive_md5": "373334cf930e0eb21b61a843485eafcb"
     },
     {
       "path": "skills/interview-brief-by-analogs 2/SKILL.md",
@@ -2696,10 +2815,10 @@
     },
     {
       "path": "skills/rail/SKILL.md",
-      "drive_id": "1IzAPHwTHD7sZjpRIWZgJzMBMYew7GD-C",
+      "drive_id": "1UEiXamPXxH48VFta8Lto_HyP9CuhY5Fc",
       "mime_type": "text/markdown",
-      "modified_time": "2026-11-28T19:00:14.664Z",
-      "drive_md5": "3cc1960443c8d294e02f1d219b6fda82"
+      "modified_time": "2026-11-29T11:42:40.355Z",
+      "drive_md5": "ff2ae6e5b27f7ab6dc2d1919258331bf"
     },
     {
       "path": "skills/research-agent/SKILL.md",
@@ -3051,6 +3170,23 @@
           "path": "skills/admin-scale/agents/openai.yaml",
           "sha256": "de1590b2a9803c0f4bc1f091805fba78a4a067008f181ce7fd852c2284d4698a",
           "size": 198
+        }
+      ]
+    },
+    {
+      "name": "alpamys-sales-rail",
+      "lifecycle": "active",
+      "source": "ilya-drive",
+      "files": [
+        {
+          "path": "skills/alpamys-sales-rail/SKILL.md",
+          "sha256": "0bf44a60a3142713ced6e2122dc1978ccb08319f5b137ca9bd816c3f8d3d04f7",
+          "size": 15184
+        },
+        {
+          "path": "skills/alpamys-sales-rail/references/example.md",
+          "sha256": "c8a423d7f042f2aa1691d1239b0d9f9c1e6bf32305cb35d235aa0f45f434c7e4",
+          "size": 8542
         }
       ]
     },
@@ -3998,8 +4134,8 @@
       "files": [
         {
           "path": "skills/deepresearch/SKILL.md",
-          "sha256": "ed0850e85e4022238faf4e94216fd4a60f60f0c7e0e793109274b512d94d2dea",
-          "size": 131484
+          "sha256": "02d5ea2a34a552374726fe52b1063f8daaa98d64b83ca41d0c7e936efc1aee86",
+          "size": 133028
         }
       ]
     },
@@ -4012,6 +4148,95 @@
           "path": "skills/demand-supply-match-intelligence/SKILL.md",
           "sha256": "c54b041086511b4054c53754c13e165e34946c1a12d616f6286b61c24cabc3e0",
           "size": 24639
+        }
+      ]
+    },
+    {
+      "name": "diff-skill",
+      "lifecycle": "active",
+      "source": "ilya-drive",
+      "files": [
+        {
+          "path": "skills/diff-skill/SKILL.md",
+          "sha256": "1e584f26abc9baea3043ac173ff6b5cf7e2a8e3b3e31062d21f6508ccc3c617d",
+          "size": 2486
+        },
+        {
+          "path": "skills/diff-skill/diff-process.md",
+          "sha256": "2130c57b47dcab6002e0079fa186aa45e3b8e47982db16075667dc5ec570337b",
+          "size": 8511
+        },
+        {
+          "path": "skills/diff-skill/evals/clean-refactor/eval.json",
+          "sha256": "8ddec593b3f7c012d72d72f8f68f4e95365e4004cd7e31fbad173d2f49f2ca45",
+          "size": 1551
+        },
+        {
+          "path": "skills/diff-skill/evals/clean-refactor/test-files/after/SKILL.md",
+          "sha256": "b791cac4230bade94edaa6e39ca3d9d7c8748389fcf62fa2e8d45e93e47305ab",
+          "size": 739
+        },
+        {
+          "path": "skills/diff-skill/evals/clean-refactor/test-files/after/review-process.md",
+          "sha256": "0113958a705c8a531e13baf460d32bf6415d98352d68ba43849b41183086166e",
+          "size": 758
+        },
+        {
+          "path": "skills/diff-skill/evals/clean-refactor/test-files/before/SKILL.md",
+          "sha256": "4c27710361f4194d3f2857188323de1e77f86aa9c20d0cec0ac1e5eabcb5dc2f",
+          "size": 1158
+        },
+        {
+          "path": "skills/diff-skill/evals/known-degradation/eval.json",
+          "sha256": "2637451f1907f6c840e4ae80e9e2a8663dc7855159fc981d8940723a1616e012",
+          "size": 1902
+        },
+        {
+          "path": "skills/diff-skill/evals/known-degradation/test-files/after/SKILL.md",
+          "sha256": "5993d946fab4955f9e71d775b32d188c27673b5bb6c3c499483e6129b40036a7",
+          "size": 758
+        },
+        {
+          "path": "skills/diff-skill/evals/known-degradation/test-files/after/example-process.md",
+          "sha256": "1562e2bbe611e24d4149231701987a38941ee0115cc286c133f28590de32de42",
+          "size": 555
+        },
+        {
+          "path": "skills/diff-skill/evals/known-degradation/test-files/after/shared-conventions.md",
+          "sha256": "0ea95d42b36c27eb363a0fab8e2483c7fc3185afa764a4eff12d2e89bb81f2c9",
+          "size": 160
+        },
+        {
+          "path": "skills/diff-skill/evals/known-degradation/test-files/before/SKILL.md",
+          "sha256": "f7ffb13fcb1a4b53a62f994a95991424fd1a845b6aaa0fd10b509818aa53d29a",
+          "size": 808
+        },
+        {
+          "path": "skills/diff-skill/evals/known-degradation/test-files/before/example-process.md",
+          "sha256": "06d1f0dfbaa4b5462b266e1a7001c2bbe60e6cef3858538cae2b0fa5026cb476",
+          "size": 553
+        },
+        {
+          "path": "skills/diff-skill/evals/known-degradation/test-files/before/shared-conventions.md",
+          "sha256": "701b8d99f90b5d8dd1ba38add730b76cff4794426a1fb15a18d2e0d469db0a7d",
+          "size": 109
+        },
+        {
+          "path": "skills/diff-skill/shared-capy-knowledge-protocol.md",
+          "sha256": "67c086d5e0ec13579e3ae64bc0a1309bec27627ce91a455716070633789fc3b9",
+          "size": 1845
+        }
+      ]
+    },
+    {
+      "name": "dm41-rvid",
+      "lifecycle": "active",
+      "source": "ilya-drive",
+      "files": [
+        {
+          "path": "skills/dm41-rvid/SKILL.md",
+          "sha256": "774803ebbd4d8a414c0969f6161437a4fd2b31e25f6f586e44eeecbd97e4b06a",
+          "size": 19079
         }
       ]
     },
@@ -4900,8 +5125,8 @@
       "files": [
         {
           "path": "skills/ingest-2/SKILL.md",
-          "sha256": "1a087810aef226be2931b1afd95b8dbf56abbbb4a5593fd57885385275d329d4",
-          "size": 136874
+          "sha256": "319c3f06843874420b98692f9c48684607c53b9ddaa52684777986ffee0a6196",
+          "size": 137418
         }
       ]
     },
@@ -5616,8 +5841,8 @@
       "files": [
         {
           "path": "skills/rail/SKILL.md",
-          "sha256": "30a6bf05d6003aa3d6cbdf78150b1cfe26c11bd8357d5452e5858f9c1b2cc5bc",
-          "size": 295781
+          "sha256": "3582891ef5af72075310a718b1ca78a596148567cbd9f2e14bd4399b5a94a95e",
+          "size": 297985
         }
       ]
     },
