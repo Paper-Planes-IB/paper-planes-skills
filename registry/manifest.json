@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_folder_id": "1KRuMs74h_cDfVcKiXL33GcaIVuNabNd-",
-  "generated_at": "2026-12-02T04:02:17Z",
+  "generated_at": "2026-12-04T04:02:19Z",
   "upstream_skill_count": 98,
   "repository_skill_count": 103,
   "legacy_skill_count": 14,
@@ -890,10 +890,10 @@
     },
     {
       "path": "skills/deepresearch/SKILL.md",
-      "drive_id": "1xioOpODJEmJZbb83YS4BuYIXWA0H33-T",
+      "drive_id": "1cIxP9A1UWHsVmXX90Tsanex2EuzOPya7",
       "mime_type": "text/markdown",
-      "modified_time": "2026-11-28T17:20:56.317Z",
-      "drive_md5": "ac375449d5424c914ad931b31861bf71"
+      "modified_time": "2026-12-02T18:17:50.417Z",
+      "drive_md5": "d6710b150fc57da5d1d966540da8d1da"
     },
     {
       "path": "skills/demand-supply-match-intelligence/SKILL.md",
@@ -4134,8 +4134,8 @@
       "files": [
         {
           "path": "skills/deepresearch/SKILL.md",
-          "sha256": "02d5ea2a34a552374726fe52b1063f8daaa98d64b83ca41d0c7e936efc1aee86",
-          "size": 133028
+          "sha256": "afda79388466cfb8bc263d727e52969b2f7829a21e36452aed49cf7fba191251",
+          "size": 134189
         }
       ]
     },
@@ -5802,6 +5802,31 @@
           "path": "skills/pp-survey-slides/SKILL.md",
           "sha256": "400048d15131f7733347d81c18f6bebaee8943b40f22e26b0ac792f62c2c5731",
           "size": 48886
+        },
+        {
+          "path": "skills/pp-survey-slides/agents/openai.yaml",
+          "sha256": "262062042bb17013a0013d0c3cb157960e101639d8e946fbdb2dae749ddf33ed",
+          "size": 401
+        },
+        {
+          "path": "skills/pp-survey-slides/references/est.md",
+          "sha256": "17de3d9a0aa7a2f6d9e7cf769566e38ee48a96fcdcf2f97afc360241d0555038",
+          "size": 3369
+        },
+        {
+          "path": "skills/pp-survey-slides/references/evals.md",
+          "sha256": "62aeafe84344997eee05438dfec22827291550c212587308d8a6cfc7f57acd98",
+          "size": 2220
+        },
+        {
+          "path": "skills/pp-survey-slides/references/layouts.md",
+          "sha256": "929675754747815ff2f26ec80e501691ebab0009664f63a4bcc46888611b6f79",
+          "size": 5767
+        },
+        {
+          "path": "skills/pp-survey-slides/references/pitfalls.md",
+          "sha256": "ec2975203e3710694763025d37c1b0b03b04d66ad61b5ea5de3f3661b9477aa4",
+          "size": 2141
         }
       ]
     },
