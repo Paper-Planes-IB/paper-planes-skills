@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_folder_id": "1KRuMs74h_cDfVcKiXL33GcaIVuNabNd-",
-  "generated_at": "2026-12-04T04:02:19Z",
+  "generated_at": "2026-12-07T04:02:21Z",
   "upstream_skill_count": 98,
   "repository_skill_count": 103,
   "legacy_skill_count": 14,
@@ -2145,8 +2145,8 @@
       "path": "skills/ingest-2/SKILL.md",
       "drive_id": "1AtI275d8IFLwJzmm0WQRVACiIKjHoiAG",
       "mime_type": "text/markdown",
-      "modified_time": "2026-11-29T11:42:40.356Z",
-      "drive_md5": "373334cf930e0eb21b61a843485eafcb"
+      "modified_time": "2026-12-04T20:35:50.040Z",
+      "drive_md5": "90ecb58166e4803e8ecdfe0028bc8fd8"
     },
     {
       "path": "skills/interview-brief-by-analogs 2/SKILL.md",
@@ -5125,8 +5125,8 @@
       "files": [
         {
           "path": "skills/ingest-2/SKILL.md",
-          "sha256": "319c3f06843874420b98692f9c48684607c53b9ddaa52684777986ffee0a6196",
-          "size": 137418
+          "sha256": "b23a2a6ae470a15c3487c697cccd77587532d1eab8d40249269f4aa19fe50500",
+          "size": 139961
         }
       ]
     },
