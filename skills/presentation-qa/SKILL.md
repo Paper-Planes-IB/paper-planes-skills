@@ -2,7 +2,7 @@
 name: presentation-qa
 description: Use when reviewing strategic presentations, slide decks, section-slide drafts, storyboards, or client-facing deck iterations for source fidelity, storyline integrity, MECE structure, claim calibration, client readiness, regression across versions, and slide-level QA. Especially useful for Paper Planes strategy decks, BPM/4th department projects, consulting presentations, and cases where facts must not be lost while simplifying the narrative.
 metadata:
-  version: "0.1.13"
+  version: "0.1.14"
   status: draft
   line: strategic-presentation-quality
   owner: Ilya
@@ -17,6 +17,17 @@ metadata:
     originator: "Илья Балахнин"
     source_contract: "../pp-slidument/SKILL.md#обязательный-гейт-нового-управленческого-вывода"
     increments:
+      - автор: "Сергей Худовеков — подход и библиотека, Илья Балахнин — решения 13.12.2026"
+        участники: "Илья Балахнин, Сергей Худовеков, Codex"
+        артефакт: "presentation-qa 0.1.14"
+        проект: "Подготовка коммерческих предложений Paper Planes"
+        фабрика: "Методология КП и презентаций"
+        тип: "локальная интеграция, без замены реализации Сергея"
+        повторное_использование: "полные КП и защита предложения"
+        проверка_качества: "сценарии 13.12.2026 в commercial-proposal-generator, контроль структуры и границ"
+        эффект: "не измерен"
+        режим: "внутренний"
+        финансы: "не создаёт обязательств"
       - author: "Илья Балахнин — требование; Codex — реализация и проверка"
         artifact: "presentation-qa 0.1.12; E68-E76"
         project: "универсальные правила QA; клиентские факты исключены"
@@ -47,6 +58,10 @@ metadata:
 Use this skill to run a rubric-based QA review of a strategic presentation or slide/storyline layer.
 
 The skill is a QA judge, not a deck author. It checks whether the current presentation version can be used for the current stage without losing project logic, distorting sources, overclaiming, or creating client-facing risk.
+
+## Полное КП — 13.12.2026
+
+Применяй [восемь вопросов покупателя и четыре заключения](../commercial-proposal-generator/references/quality_checklist.md) на текущей версии. Сверь исходные обязательства до и после выбора макета, 5 кейсов и 15 разных логотипов, границы разработки и внедрения. Для закупочной формы без деки сверяй её поля с требованиями закупки. Не требуй слайдов. Положительная техническая проверка не заменяет проверку смысла и решения покупателя.
 
 ## Обязательная проверка КП до первого PDF — 14.10.2026
 
