@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source_folder_id": "1KRuMs74h_cDfVcKiXL33GcaIVuNabNd-",
-  "generated_at": "2026-12-14T04:02:23Z",
-  "upstream_skill_count": 98,
-  "repository_skill_count": 103,
+  "generated_at": "2026-12-15T04:03:25Z",
+  "upstream_skill_count": 99,
+  "repository_skill_count": 104,
   "legacy_skill_count": 14,
   "upstream_inventory": [
     {
@@ -2149,6 +2149,13 @@
       "drive_md5": "8840623d73efbbcb1ad8ec0ddc5f2393"
     },
     {
+      "path": "skills/ingredient-sales-scripts/SKILL.md",
+      "drive_id": "1K7n74PfRauP6ggHk7hFyovhmmfOdHCS8",
+      "mime_type": "text/markdown",
+      "modified_time": "2026-12-10T20:31:52.586Z",
+      "drive_md5": "d4ed6aa0cd31f97c181bff291d62e4d2"
+    },
+    {
       "path": "skills/interview-brief-by-analogs 2/SKILL.md",
       "drive_id": "193kj91q0o0liBDrGLYp4RxhwG8hvZG9V",
       "mime_type": "text/markdown",
@@ -2815,10 +2822,10 @@
     },
     {
       "path": "skills/rail/SKILL.md",
-      "drive_id": "1UEiXamPXxH48VFta8Lto_HyP9CuhY5Fc",
+      "drive_id": "1HS608xbmPdAYWpKnYfClNMGCyvwVuLoA",
       "mime_type": "text/markdown",
-      "modified_time": "2026-12-13T12:49:44.469Z",
-      "drive_md5": "2d04672ca381f2e9ec4009d77ba5696d"
+      "modified_time": "2026-12-13T14:23:49.718Z",
+      "drive_md5": "ae5dc2f21ce4674694c1f2d3ccdff23d"
     },
     {
       "path": "skills/research-agent/SKILL.md",
@@ -5131,6 +5138,18 @@
       ]
     },
     {
+      "name": "ingredient-sales-scripts",
+      "lifecycle": "active",
+      "source": "ilya-drive",
+      "files": [
+        {
+          "path": "skills/ingredient-sales-scripts/SKILL.md",
+          "sha256": "108d0d397ff7ccc6c5a26da69b6c49b42bea948d1fae5050743eede2dc52ea62",
+          "size": 20277
+        }
+      ]
+    },
+    {
       "name": "interview-brief-by-analogs",
       "lifecycle": "active",
       "source": "ilya-drive",
@@ -5866,8 +5885,8 @@
       "files": [
         {
           "path": "skills/rail/SKILL.md",
-          "sha256": "b0bde888cab34b2f6a217979a7fa62174c10313d62e9c1644bdabaf904e6f165",
-          "size": 304869
+          "sha256": "bff80a76abb1e8c55125c1d33257775538a0b5f0b9dba96696e865e8effb8046",
+          "size": 306652
         }
       ]
     },
