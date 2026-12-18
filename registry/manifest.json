@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_folder_id": "1KRuMs74h_cDfVcKiXL33GcaIVuNabNd-",
-  "generated_at": "2026-12-15T04:03:25Z",
+  "generated_at": "2026-12-18T04:02:15Z",
   "upstream_skill_count": 99,
   "repository_skill_count": 104,
   "legacy_skill_count": 14,
@@ -2670,8 +2670,8 @@
       "path": "skills/pp-slidument/SKILL.md",
       "drive_id": "1Px6SDCWX79Y0pAYKlDthzvJZredY6gAt",
       "mime_type": "text/markdown",
-      "modified_time": "2026-12-13T19:11:07.100Z",
-      "drive_md5": "d3a68f483d93b8044cd0a98082e0e2a9"
+      "modified_time": "2026-12-17T06:50:24.107Z",
+      "drive_md5": "6f62fec0f36cd20225e1a7502352f59f"
     },
     {
       "path": "skills/pp-slidument/agents/pp-slide-critic.md",
@@ -2803,8 +2803,8 @@
       "path": "skills/presentation-qa/SKILL.md",
       "drive_id": "1LgQYF1TX3dia1QfVnc1NSMTqVh-8BY2H",
       "mime_type": "text/markdown",
-      "modified_time": "2026-12-13T19:11:07.102Z",
-      "drive_md5": "d230a94b8a038a0c9964caa6aa06e878"
+      "modified_time": "2026-12-17T06:50:24.109Z",
+      "drive_md5": "585974a0953f3ce8ade5a8b44033a183"
     },
     {
       "path": "skills/presentation-qa/agents/openai.yaml",
@@ -2824,8 +2824,8 @@
       "path": "skills/rail/SKILL.md",
       "drive_id": "1HS608xbmPdAYWpKnYfClNMGCyvwVuLoA",
       "mime_type": "text/markdown",
-      "modified_time": "2026-12-13T14:23:49.718Z",
-      "drive_md5": "ae5dc2f21ce4674694c1f2d3ccdff23d"
+      "modified_time": "2026-12-17T15:33:43.269Z",
+      "drive_md5": "9702729faf0bbd7c0a517a3a8fbe0bca"
     },
     {
       "path": "skills/research-agent/SKILL.md",
@@ -5715,8 +5715,8 @@
         },
         {
           "path": "skills/pp-slidument/SKILL.md",
-          "sha256": "f2c298f6491b63595495faa818a4ee7d1029960ae9e70443f2c21a0247515ad9",
-          "size": 178893
+          "sha256": "a153af53e6f6e16862c2d7e68acced8f7bb89286ea35648f68b5f4a34ce8cac7",
+          "size": 182636
         },
         {
           "path": "skills/pp-slidument/agents/pp-slide-critic.md",
@@ -5856,8 +5856,8 @@
       "files": [
         {
           "path": "skills/presentation-qa/SKILL.md",
-          "sha256": "ce74d4435d721e411a47907fc45169cc2344387cae65ae2cd449e7a5b0d45e6d",
-          "size": 100564
+          "sha256": "cf7b08ffd76e53236823404b08763bdc5e913ea30fe79c8fa705fc173ba1e22d",
+          "size": 106122
         },
         {
           "path": "skills/presentation-qa/agents/openai.yaml",
@@ -5885,8 +5885,8 @@
       "files": [
         {
           "path": "skills/rail/SKILL.md",
-          "sha256": "bff80a76abb1e8c55125c1d33257775538a0b5f0b9dba96696e865e8effb8046",
-          "size": 306652
+          "sha256": "8b0a4e5e8faa49a9ba074893467ce73fb2b691755266346effe36941e94a1d93",
+          "size": 307176
         }
       ]
     },
