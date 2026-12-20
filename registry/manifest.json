@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_folder_id": "1KRuMs74h_cDfVcKiXL33GcaIVuNabNd-",
-  "generated_at": "2026-12-18T04:02:15Z",
+  "generated_at": "2026-12-20T04:02:28Z",
   "upstream_skill_count": 99,
   "repository_skill_count": 104,
   "legacy_skill_count": 14,
@@ -724,8 +724,8 @@
       "path": "skills/consulting-slides-creator/SKILL.md",
       "drive_id": "1cJyVoUZp1ddfrQw5puhHkXV_1A66m99A",
       "mime_type": "text/markdown",
-      "modified_time": "2026-10-25T16:26:24.907Z",
-      "drive_md5": "4985be471391b2fb5896b6108cde92ba"
+      "modified_time": "2026-12-15T20:01:57.213Z",
+      "drive_md5": "790d1a1a40e73e9fc5bc2d9a0ab1c33b"
     },
     {
       "path": "skills/consulting-slides-creator/references/consulting_principles.md",
@@ -4001,8 +4001,8 @@
       "files": [
         {
           "path": "skills/consulting-slides-creator/SKILL.md",
-          "sha256": "2c07113e7cbd700ff006907e3b14424355d0380a9445fb5a8c6e7c5286115db0",
-          "size": 10916
+          "sha256": "13510f349bf8ccebe5bc753b4ba88839bfec4d7ce123e9c2788bb3f7f74b158a",
+          "size": 13091
         },
         {
           "path": "skills/consulting-slides-creator/references/consulting_principles.md",
