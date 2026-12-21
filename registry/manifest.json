@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_folder_id": "1KRuMs74h_cDfVcKiXL33GcaIVuNabNd-",
-  "generated_at": "2026-12-20T04:02:28Z",
+  "generated_at": "2026-12-21T04:02:41Z",
   "upstream_skill_count": 99,
   "repository_skill_count": 104,
   "legacy_skill_count": 14,
@@ -2822,10 +2822,10 @@
     },
     {
       "path": "skills/rail/SKILL.md",
-      "drive_id": "1HS608xbmPdAYWpKnYfClNMGCyvwVuLoA",
+      "drive_id": "1yEB-nzx0zrqdVAP-QpZLUlTCAnt91tc-",
       "mime_type": "text/markdown",
-      "modified_time": "2026-12-17T15:33:43.269Z",
-      "drive_md5": "9702729faf0bbd7c0a517a3a8fbe0bca"
+      "modified_time": "2026-12-20T13:27:53.376Z",
+      "drive_md5": "962ad44815f9dc38b00b06f6f338ef0a"
     },
     {
       "path": "skills/research-agent/SKILL.md",
@@ -5885,8 +5885,8 @@
       "files": [
         {
           "path": "skills/rail/SKILL.md",
-          "sha256": "8b0a4e5e8faa49a9ba074893467ce73fb2b691755266346effe36941e94a1d93",
-          "size": 307176
+          "sha256": "bb2656af5f54e1ae0ecdf2c7d2e035222bf36ef40b7539f2536f2ba1a00d9749",
+          "size": 314338
         }
       ]
     },
